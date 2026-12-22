@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["G2SAFJCG5R.com.orisala.leafbook"],
+        "components": [{ "/": "/leafbook/plant/*" }]
+      }
+    ]
+  }
+}
